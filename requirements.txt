@@ -1,0 +1,13 @@
+Pillow
+accelerate
+datasets<4
+diffusers
+huggingface-hub
+jupyterlab
+protobuf
+python-dotenv
+sacremoses
+sentencepiece
+soundfile
+torch
+transformers>=4.53,<5
